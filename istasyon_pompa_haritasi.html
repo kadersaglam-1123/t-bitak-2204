@@ -1,0 +1,2117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_749567afdfebde85548b1ffe4c91e4d2 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_749567afdfebde85548b1ffe4c91e4d2" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_749567afdfebde85548b1ffe4c91e4d2 = L.map(
+                "map_749567afdfebde85548b1ffe4c91e4d2",
+                {
+                    center: [40.893354228571425, 29.26288060952381],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e8bcab416302349ddca9fcea7be4b25f = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_e8bcab416302349ddca9fcea7be4b25f.addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var marker_e09bd5b7a314a087d88c3c5b53d0f81a = L.marker(
+                [40.8968375, 29.2249513],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_4c32ef029d15ca62e25e05c6f8031672 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_502907264120eddea9754695f73722e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c06b498bac261e5812f0f0428b11120 = $(`<div id="html_9c06b498bac261e5812f0f0428b11120" style="width: 100.0%; height: 100.0%;">İstasyon ID: 1</div>`)[0];
+                popup_502907264120eddea9754695f73722e8.setContent(html_9c06b498bac261e5812f0f0428b11120);
+            
+        
+
+        marker_e09bd5b7a314a087d88c3c5b53d0f81a.bindPopup(popup_502907264120eddea9754695f73722e8)
+        ;
+
+        
+    
+    
+            marker_e09bd5b7a314a087d88c3c5b53d0f81a.bindTooltip(
+                `<div>
+                     ID: 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e09bd5b7a314a087d88c3c5b53d0f81a.setIcon(icon_4c32ef029d15ca62e25e05c6f8031672);
+            
+    
+            var marker_831fe703327d1763ebeef3f09292502b = L.marker(
+                [40.8815155, 29.2403352],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_8b930d827984a7366d48269c2a2d73dc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_80e36a61ea72e831cf50c49b58218726 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_55a3d0f5c4971a13d968b77231411103 = $(`<div id="html_55a3d0f5c4971a13d968b77231411103" style="width: 100.0%; height: 100.0%;">İstasyon ID: 2</div>`)[0];
+                popup_80e36a61ea72e831cf50c49b58218726.setContent(html_55a3d0f5c4971a13d968b77231411103);
+            
+        
+
+        marker_831fe703327d1763ebeef3f09292502b.bindPopup(popup_80e36a61ea72e831cf50c49b58218726)
+        ;
+
+        
+    
+    
+            marker_831fe703327d1763ebeef3f09292502b.bindTooltip(
+                `<div>
+                     ID: 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_831fe703327d1763ebeef3f09292502b.setIcon(icon_8b930d827984a7366d48269c2a2d73dc);
+            
+    
+            var marker_d1a29f363a24769c2e02350bdb034acb = L.marker(
+                [40.8756773, 29.2328762],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_17582e10c7c1a969e328bf9b1151f04f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_135d298eb776581d7fb476d91d6d301d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e0991d146344e55074d3a5349fe49359 = $(`<div id="html_e0991d146344e55074d3a5349fe49359" style="width: 100.0%; height: 100.0%;">İstasyon ID: 3</div>`)[0];
+                popup_135d298eb776581d7fb476d91d6d301d.setContent(html_e0991d146344e55074d3a5349fe49359);
+            
+        
+
+        marker_d1a29f363a24769c2e02350bdb034acb.bindPopup(popup_135d298eb776581d7fb476d91d6d301d)
+        ;
+
+        
+    
+    
+            marker_d1a29f363a24769c2e02350bdb034acb.bindTooltip(
+                `<div>
+                     ID: 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d1a29f363a24769c2e02350bdb034acb.setIcon(icon_17582e10c7c1a969e328bf9b1151f04f);
+            
+    
+            var marker_2be816c9416d74f2dfa6cd17c34130ce = L.marker(
+                [40.8868524, 29.2399111],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_1173823a24c7053266eae111dc61348b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4f5326ec7bec31b7b59d48c8fd5c6be8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e6e7ea24773da5a2cb7396a8517a1df = $(`<div id="html_8e6e7ea24773da5a2cb7396a8517a1df" style="width: 100.0%; height: 100.0%;">İstasyon ID: 4</div>`)[0];
+                popup_4f5326ec7bec31b7b59d48c8fd5c6be8.setContent(html_8e6e7ea24773da5a2cb7396a8517a1df);
+            
+        
+
+        marker_2be816c9416d74f2dfa6cd17c34130ce.bindPopup(popup_4f5326ec7bec31b7b59d48c8fd5c6be8)
+        ;
+
+        
+    
+    
+            marker_2be816c9416d74f2dfa6cd17c34130ce.bindTooltip(
+                `<div>
+                     ID: 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2be816c9416d74f2dfa6cd17c34130ce.setIcon(icon_1173823a24c7053266eae111dc61348b);
+            
+    
+            var marker_264a90796e2e18740d77a75aba15cc56 = L.marker(
+                [40.8811477, 29.2553456],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_1e2aee3b7bb8b8d430f0b800be074fec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_779c7b17e0a79e3d51a86865c71a82c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b6a487f0cd75d9ac354f1acbff1ab75 = $(`<div id="html_5b6a487f0cd75d9ac354f1acbff1ab75" style="width: 100.0%; height: 100.0%;">İstasyon ID: 5</div>`)[0];
+                popup_779c7b17e0a79e3d51a86865c71a82c3.setContent(html_5b6a487f0cd75d9ac354f1acbff1ab75);
+            
+        
+
+        marker_264a90796e2e18740d77a75aba15cc56.bindPopup(popup_779c7b17e0a79e3d51a86865c71a82c3)
+        ;
+
+        
+    
+    
+            marker_264a90796e2e18740d77a75aba15cc56.bindTooltip(
+                `<div>
+                     ID: 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_264a90796e2e18740d77a75aba15cc56.setIcon(icon_1e2aee3b7bb8b8d430f0b800be074fec);
+            
+    
+            var marker_2f98306474c8df105b99c7552dc97c1b = L.marker(
+                [40.9093711, 29.2951636],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_231fa3481ea99c29beb4ddb91317c9c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0488c7356e9fb667add525578e3c2e29 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6e6a39d96df7c0f8eda6cdaed3e702d5 = $(`<div id="html_6e6a39d96df7c0f8eda6cdaed3e702d5" style="width: 100.0%; height: 100.0%;">İstasyon ID: 6</div>`)[0];
+                popup_0488c7356e9fb667add525578e3c2e29.setContent(html_6e6a39d96df7c0f8eda6cdaed3e702d5);
+            
+        
+
+        marker_2f98306474c8df105b99c7552dc97c1b.bindPopup(popup_0488c7356e9fb667add525578e3c2e29)
+        ;
+
+        
+    
+    
+            marker_2f98306474c8df105b99c7552dc97c1b.bindTooltip(
+                `<div>
+                     ID: 6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2f98306474c8df105b99c7552dc97c1b.setIcon(icon_231fa3481ea99c29beb4ddb91317c9c8);
+            
+    
+            var marker_2eb80895f80d3ccde8f6bc07349a1d41 = L.marker(
+                [40.9053415, 29.2853766],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_d78a422a17600d173917e528006ba340 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_28a65c4e645176ce6ab0d7087b577ca2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_30e05acfba18c4f0c7d5b062f9b99767 = $(`<div id="html_30e05acfba18c4f0c7d5b062f9b99767" style="width: 100.0%; height: 100.0%;">İstasyon ID: 7</div>`)[0];
+                popup_28a65c4e645176ce6ab0d7087b577ca2.setContent(html_30e05acfba18c4f0c7d5b062f9b99767);
+            
+        
+
+        marker_2eb80895f80d3ccde8f6bc07349a1d41.bindPopup(popup_28a65c4e645176ce6ab0d7087b577ca2)
+        ;
+
+        
+    
+    
+            marker_2eb80895f80d3ccde8f6bc07349a1d41.bindTooltip(
+                `<div>
+                     ID: 7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2eb80895f80d3ccde8f6bc07349a1d41.setIcon(icon_d78a422a17600d173917e528006ba340);
+            
+    
+            var marker_5346116d10fd8cefd48b36a1cdd90217 = L.marker(
+                [40.881089, 29.2323267],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_933d80eeb12fa3ff762c7b0c378d09bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_16d16d4e17c3c190b1e1c7a58cc9c357 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_577d3639f15f3eea536fa14c8d7425f5 = $(`<div id="html_577d3639f15f3eea536fa14c8d7425f5" style="width: 100.0%; height: 100.0%;">İstasyon ID: 8</div>`)[0];
+                popup_16d16d4e17c3c190b1e1c7a58cc9c357.setContent(html_577d3639f15f3eea536fa14c8d7425f5);
+            
+        
+
+        marker_5346116d10fd8cefd48b36a1cdd90217.bindPopup(popup_16d16d4e17c3c190b1e1c7a58cc9c357)
+        ;
+
+        
+    
+    
+            marker_5346116d10fd8cefd48b36a1cdd90217.bindTooltip(
+                `<div>
+                     ID: 8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5346116d10fd8cefd48b36a1cdd90217.setIcon(icon_933d80eeb12fa3ff762c7b0c378d09bb);
+            
+    
+            var marker_69ed1300542227c13147fdae889eda40 = L.marker(
+                [40.9067741, 29.2527557],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_5dd6942e9d5e09066972570dcbff0894 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_308b9d0f8dd2746ea591cd8ba317aa34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_82e5a92ec29bb661210b6e1477b6a53e = $(`<div id="html_82e5a92ec29bb661210b6e1477b6a53e" style="width: 100.0%; height: 100.0%;">İstasyon ID: 9</div>`)[0];
+                popup_308b9d0f8dd2746ea591cd8ba317aa34.setContent(html_82e5a92ec29bb661210b6e1477b6a53e);
+            
+        
+
+        marker_69ed1300542227c13147fdae889eda40.bindPopup(popup_308b9d0f8dd2746ea591cd8ba317aa34)
+        ;
+
+        
+    
+    
+            marker_69ed1300542227c13147fdae889eda40.bindTooltip(
+                `<div>
+                     ID: 9
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_69ed1300542227c13147fdae889eda40.setIcon(icon_5dd6942e9d5e09066972570dcbff0894);
+            
+    
+            var marker_2667e608aa6a05fb0b113e8ca96e2e23 = L.marker(
+                [40.9015949, 29.2470027],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_f8882fd539d7cdf2925364df40d000a6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f96b834591cbfe1815a9b9704f12a2c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_26e85e40368dc2185e877748918334dc = $(`<div id="html_26e85e40368dc2185e877748918334dc" style="width: 100.0%; height: 100.0%;">İstasyon ID: 10</div>`)[0];
+                popup_f96b834591cbfe1815a9b9704f12a2c7.setContent(html_26e85e40368dc2185e877748918334dc);
+            
+        
+
+        marker_2667e608aa6a05fb0b113e8ca96e2e23.bindPopup(popup_f96b834591cbfe1815a9b9704f12a2c7)
+        ;
+
+        
+    
+    
+            marker_2667e608aa6a05fb0b113e8ca96e2e23.bindTooltip(
+                `<div>
+                     ID: 10
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2667e608aa6a05fb0b113e8ca96e2e23.setIcon(icon_f8882fd539d7cdf2925364df40d000a6);
+            
+    
+            var marker_7f5dc5af0cdcdaecad49f17b6e411967 = L.marker(
+                [40.895696, 29.2490574],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_d36b451f50bc8cdd13f4074864c49268 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7d85800d76905c6839b4206ce69c2c41 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9c478004708949a85ed316938ef56c6 = $(`<div id="html_b9c478004708949a85ed316938ef56c6" style="width: 100.0%; height: 100.0%;">İstasyon ID: 11</div>`)[0];
+                popup_7d85800d76905c6839b4206ce69c2c41.setContent(html_b9c478004708949a85ed316938ef56c6);
+            
+        
+
+        marker_7f5dc5af0cdcdaecad49f17b6e411967.bindPopup(popup_7d85800d76905c6839b4206ce69c2c41)
+        ;
+
+        
+    
+    
+            marker_7f5dc5af0cdcdaecad49f17b6e411967.bindTooltip(
+                `<div>
+                     ID: 11
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7f5dc5af0cdcdaecad49f17b6e411967.setIcon(icon_d36b451f50bc8cdd13f4074864c49268);
+            
+    
+            var marker_00739d9b01458cedcb097a688042e87a = L.marker(
+                [40.859498, 29.2815455],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_f758e1bc9b74431205eb3941fec94fea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_12289252791602d9150e7240cdd760e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2e9ecd73a63ca9629a553a2024d31693 = $(`<div id="html_2e9ecd73a63ca9629a553a2024d31693" style="width: 100.0%; height: 100.0%;">İstasyon ID: 12</div>`)[0];
+                popup_12289252791602d9150e7240cdd760e9.setContent(html_2e9ecd73a63ca9629a553a2024d31693);
+            
+        
+
+        marker_00739d9b01458cedcb097a688042e87a.bindPopup(popup_12289252791602d9150e7240cdd760e9)
+        ;
+
+        
+    
+    
+            marker_00739d9b01458cedcb097a688042e87a.bindTooltip(
+                `<div>
+                     ID: 12
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_00739d9b01458cedcb097a688042e87a.setIcon(icon_f758e1bc9b74431205eb3941fec94fea);
+            
+    
+            var marker_5be51a653defa42566288d3e8acc4989 = L.marker(
+                [40.9266858, 29.3175598],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_c8d3a89227874be90973fe5e8411d2bf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_be6edb3f0f94b1f36b8b863bbfdb1f50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd759f3a251c7d6e49bebfb51d913dbf = $(`<div id="html_bd759f3a251c7d6e49bebfb51d913dbf" style="width: 100.0%; height: 100.0%;">İstasyon ID: 13</div>`)[0];
+                popup_be6edb3f0f94b1f36b8b863bbfdb1f50.setContent(html_bd759f3a251c7d6e49bebfb51d913dbf);
+            
+        
+
+        marker_5be51a653defa42566288d3e8acc4989.bindPopup(popup_be6edb3f0f94b1f36b8b863bbfdb1f50)
+        ;
+
+        
+    
+    
+            marker_5be51a653defa42566288d3e8acc4989.bindTooltip(
+                `<div>
+                     ID: 13
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5be51a653defa42566288d3e8acc4989.setIcon(icon_c8d3a89227874be90973fe5e8411d2bf);
+            
+    
+            var marker_c5888e032ae5b88110126584f90ac09e = L.marker(
+                [40.891373, 29.233194],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_97fbc3fb8cf026fb6192e1a15aa1d086 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_98b271bff7d5a43428542e75cd972d49 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_243f9b44fb3af61071099e871cad6c08 = $(`<div id="html_243f9b44fb3af61071099e871cad6c08" style="width: 100.0%; height: 100.0%;">İstasyon ID: 14</div>`)[0];
+                popup_98b271bff7d5a43428542e75cd972d49.setContent(html_243f9b44fb3af61071099e871cad6c08);
+            
+        
+
+        marker_c5888e032ae5b88110126584f90ac09e.bindPopup(popup_98b271bff7d5a43428542e75cd972d49)
+        ;
+
+        
+    
+    
+            marker_c5888e032ae5b88110126584f90ac09e.bindTooltip(
+                `<div>
+                     ID: 14
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c5888e032ae5b88110126584f90ac09e.setIcon(icon_97fbc3fb8cf026fb6192e1a15aa1d086);
+            
+    
+            var marker_406d15b27ed9c7f298d05b741eb125f5 = L.marker(
+                [40.8865592, 29.2418964],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_a4016ac12abc5dc6540ae8eb18449ee1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ae741a3296a64dda1a7e413e75ce0ba8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_773ac2b8038142dfb39309dc5597547a = $(`<div id="html_773ac2b8038142dfb39309dc5597547a" style="width: 100.0%; height: 100.0%;">İstasyon ID: 15</div>`)[0];
+                popup_ae741a3296a64dda1a7e413e75ce0ba8.setContent(html_773ac2b8038142dfb39309dc5597547a);
+            
+        
+
+        marker_406d15b27ed9c7f298d05b741eb125f5.bindPopup(popup_ae741a3296a64dda1a7e413e75ce0ba8)
+        ;
+
+        
+    
+    
+            marker_406d15b27ed9c7f298d05b741eb125f5.bindTooltip(
+                `<div>
+                     ID: 15
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_406d15b27ed9c7f298d05b741eb125f5.setIcon(icon_a4016ac12abc5dc6540ae8eb18449ee1);
+            
+    
+            var marker_f6facefe46304efe0edd4b3f1b4b0ed7 = L.marker(
+                [40.885945, 29.286563],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_5f3776cee5ad0a708b373cd643b986b2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9c9e84f2ca1bb680567267632f3851a2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ecac5707cc3c206346e0aa78db08358 = $(`<div id="html_3ecac5707cc3c206346e0aa78db08358" style="width: 100.0%; height: 100.0%;">İstasyon ID: 16</div>`)[0];
+                popup_9c9e84f2ca1bb680567267632f3851a2.setContent(html_3ecac5707cc3c206346e0aa78db08358);
+            
+        
+
+        marker_f6facefe46304efe0edd4b3f1b4b0ed7.bindPopup(popup_9c9e84f2ca1bb680567267632f3851a2)
+        ;
+
+        
+    
+    
+            marker_f6facefe46304efe0edd4b3f1b4b0ed7.bindTooltip(
+                `<div>
+                     ID: 16
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f6facefe46304efe0edd4b3f1b4b0ed7.setIcon(icon_5f3776cee5ad0a708b373cd643b986b2);
+            
+    
+            var marker_851165306118726fc73f9e595f68808c = L.marker(
+                [40.8943224, 29.2284918],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_de9074f399674461c197ba7e7922ab33 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5b488ce0f50e45248aedcd91d206b732 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11ef62b369f8692cb74822d86da250c1 = $(`<div id="html_11ef62b369f8692cb74822d86da250c1" style="width: 100.0%; height: 100.0%;">İstasyon ID: 17</div>`)[0];
+                popup_5b488ce0f50e45248aedcd91d206b732.setContent(html_11ef62b369f8692cb74822d86da250c1);
+            
+        
+
+        marker_851165306118726fc73f9e595f68808c.bindPopup(popup_5b488ce0f50e45248aedcd91d206b732)
+        ;
+
+        
+    
+    
+            marker_851165306118726fc73f9e595f68808c.bindTooltip(
+                `<div>
+                     ID: 17
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_851165306118726fc73f9e595f68808c.setIcon(icon_de9074f399674461c197ba7e7922ab33);
+            
+    
+            var marker_3a37d2cb686f777a92055027a1305780 = L.marker(
+                [40.904372, 29.2786929],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_e9c8049d03257325b2beb7770c5e3c8f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b76da0dd04a0e922f12d2af3dbc46d14 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9dec08d17a69df03b08267790c85bbf4 = $(`<div id="html_9dec08d17a69df03b08267790c85bbf4" style="width: 100.0%; height: 100.0%;">İstasyon ID: 18</div>`)[0];
+                popup_b76da0dd04a0e922f12d2af3dbc46d14.setContent(html_9dec08d17a69df03b08267790c85bbf4);
+            
+        
+
+        marker_3a37d2cb686f777a92055027a1305780.bindPopup(popup_b76da0dd04a0e922f12d2af3dbc46d14)
+        ;
+
+        
+    
+    
+            marker_3a37d2cb686f777a92055027a1305780.bindTooltip(
+                `<div>
+                     ID: 18
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3a37d2cb686f777a92055027a1305780.setIcon(icon_e9c8049d03257325b2beb7770c5e3c8f);
+            
+    
+            var marker_fb493cd8d5f136a8593c60c985990ca8 = L.marker(
+                [40.9079618, 29.2933732],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_2e4df245d42e47f7f3820885186492e3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dafc8da810667b6e4b938a6c57f89f16 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d7f48115b50228d2f29ef6e5a7dd1bdb = $(`<div id="html_d7f48115b50228d2f29ef6e5a7dd1bdb" style="width: 100.0%; height: 100.0%;">İstasyon ID: 19</div>`)[0];
+                popup_dafc8da810667b6e4b938a6c57f89f16.setContent(html_d7f48115b50228d2f29ef6e5a7dd1bdb);
+            
+        
+
+        marker_fb493cd8d5f136a8593c60c985990ca8.bindPopup(popup_dafc8da810667b6e4b938a6c57f89f16)
+        ;
+
+        
+    
+    
+            marker_fb493cd8d5f136a8593c60c985990ca8.bindTooltip(
+                `<div>
+                     ID: 19
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fb493cd8d5f136a8593c60c985990ca8.setIcon(icon_2e4df245d42e47f7f3820885186492e3);
+            
+    
+            var marker_4ad2ad742f42b1142b9bf8d5ebf30ae9 = L.marker(
+                [40.914902, 29.303618],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_9921704621b3be842c69f15574ae7034 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_32b0d55c242d7cb22eb62766c40c2c96 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fa92e0304d78e8040e9861d2666f762e = $(`<div id="html_fa92e0304d78e8040e9861d2666f762e" style="width: 100.0%; height: 100.0%;">İstasyon ID: 20</div>`)[0];
+                popup_32b0d55c242d7cb22eb62766c40c2c96.setContent(html_fa92e0304d78e8040e9861d2666f762e);
+            
+        
+
+        marker_4ad2ad742f42b1142b9bf8d5ebf30ae9.bindPopup(popup_32b0d55c242d7cb22eb62766c40c2c96)
+        ;
+
+        
+    
+    
+            marker_4ad2ad742f42b1142b9bf8d5ebf30ae9.bindTooltip(
+                `<div>
+                     ID: 20
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4ad2ad742f42b1142b9bf8d5ebf30ae9.setIcon(icon_9921704621b3be842c69f15574ae7034);
+            
+    
+            var marker_1eb26a14bf07b63272a7687357103372 = L.marker(
+                [40.856096, 29.2912778],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_563d663a8c8dfa4bccd9ffc419624fd3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f39916bf276a2d9371e4f96b77e12b6d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee5c6c946637563bf6131474e34b8179 = $(`<div id="html_ee5c6c946637563bf6131474e34b8179" style="width: 100.0%; height: 100.0%;">İstasyon ID: 21</div>`)[0];
+                popup_f39916bf276a2d9371e4f96b77e12b6d.setContent(html_ee5c6c946637563bf6131474e34b8179);
+            
+        
+
+        marker_1eb26a14bf07b63272a7687357103372.bindPopup(popup_f39916bf276a2d9371e4f96b77e12b6d)
+        ;
+
+        
+    
+    
+            marker_1eb26a14bf07b63272a7687357103372.bindTooltip(
+                `<div>
+                     ID: 21
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1eb26a14bf07b63272a7687357103372.setIcon(icon_563d663a8c8dfa4bccd9ffc419624fd3);
+            
+    
+            var marker_290bc01fd30295872274607d5af027a9 = L.marker(
+                [40.9264845, 29.3156064],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_455ffc82db5f4867849ce469ce078386 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7c2648c6beb2b675b7a06c6a07c90e15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e5553c8b34c994b7c4253ed73e202222 = $(`<div id="html_e5553c8b34c994b7c4253ed73e202222" style="width: 100.0%; height: 100.0%;">İstasyon ID: 22</div>`)[0];
+                popup_7c2648c6beb2b675b7a06c6a07c90e15.setContent(html_e5553c8b34c994b7c4253ed73e202222);
+            
+        
+
+        marker_290bc01fd30295872274607d5af027a9.bindPopup(popup_7c2648c6beb2b675b7a06c6a07c90e15)
+        ;
+
+        
+    
+    
+            marker_290bc01fd30295872274607d5af027a9.bindTooltip(
+                `<div>
+                     ID: 22
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_290bc01fd30295872274607d5af027a9.setIcon(icon_455ffc82db5f4867849ce469ce078386);
+            
+    
+            var marker_c6318e82a6b00641eefea5ac4840e965 = L.marker(
+                [40.899134, 29.2686629],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_3ccccfe767129abbe2ef0c89a14d70c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f68c46579aa16690f6ae5f329b434ce2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_505375120072c3ccaf363c2abc58e8fb = $(`<div id="html_505375120072c3ccaf363c2abc58e8fb" style="width: 100.0%; height: 100.0%;">İstasyon ID: 23</div>`)[0];
+                popup_f68c46579aa16690f6ae5f329b434ce2.setContent(html_505375120072c3ccaf363c2abc58e8fb);
+            
+        
+
+        marker_c6318e82a6b00641eefea5ac4840e965.bindPopup(popup_f68c46579aa16690f6ae5f329b434ce2)
+        ;
+
+        
+    
+    
+            marker_c6318e82a6b00641eefea5ac4840e965.bindTooltip(
+                `<div>
+                     ID: 23
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c6318e82a6b00641eefea5ac4840e965.setIcon(icon_3ccccfe767129abbe2ef0c89a14d70c8);
+            
+    
+            var marker_927cb057f31ccf91344c0b8d8e9b9b42 = L.marker(
+                [40.8986284, 29.2596818],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_81dde8917aeb166726db345795c87ec2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e8c2f7df356d79dcc3532104b0348db4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_526f1ee1281f0aa7e023e2764729e9b0 = $(`<div id="html_526f1ee1281f0aa7e023e2764729e9b0" style="width: 100.0%; height: 100.0%;">İstasyon ID: 24</div>`)[0];
+                popup_e8c2f7df356d79dcc3532104b0348db4.setContent(html_526f1ee1281f0aa7e023e2764729e9b0);
+            
+        
+
+        marker_927cb057f31ccf91344c0b8d8e9b9b42.bindPopup(popup_e8c2f7df356d79dcc3532104b0348db4)
+        ;
+
+        
+    
+    
+            marker_927cb057f31ccf91344c0b8d8e9b9b42.bindTooltip(
+                `<div>
+                     ID: 24
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_927cb057f31ccf91344c0b8d8e9b9b42.setIcon(icon_81dde8917aeb166726db345795c87ec2);
+            
+    
+            var marker_b46a5532558b612e58549ed49a13da20 = L.marker(
+                [40.8975594, 29.2541411],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_579f1eaaaa67693a581e4fe3b1f964eb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9448ac67e68bc6d42fc4213e51784676 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad5f596fd7704f638a2151d549675682 = $(`<div id="html_ad5f596fd7704f638a2151d549675682" style="width: 100.0%; height: 100.0%;">İstasyon ID: 25</div>`)[0];
+                popup_9448ac67e68bc6d42fc4213e51784676.setContent(html_ad5f596fd7704f638a2151d549675682);
+            
+        
+
+        marker_b46a5532558b612e58549ed49a13da20.bindPopup(popup_9448ac67e68bc6d42fc4213e51784676)
+        ;
+
+        
+    
+    
+            marker_b46a5532558b612e58549ed49a13da20.bindTooltip(
+                `<div>
+                     ID: 25
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b46a5532558b612e58549ed49a13da20.setIcon(icon_579f1eaaaa67693a581e4fe3b1f964eb);
+            
+    
+            var marker_b6cfec0b693bcffa6195c921f30809ce = L.marker(
+                [40.8903882, 29.2360378],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_7ae526c00aa9260df84d076da11b85cb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bac4b905f2c0a9bcd92ff55e816cbce3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f16e1c7a5a299c9f8bd97d2b2d870399 = $(`<div id="html_f16e1c7a5a299c9f8bd97d2b2d870399" style="width: 100.0%; height: 100.0%;">İstasyon ID: 26</div>`)[0];
+                popup_bac4b905f2c0a9bcd92ff55e816cbce3.setContent(html_f16e1c7a5a299c9f8bd97d2b2d870399);
+            
+        
+
+        marker_b6cfec0b693bcffa6195c921f30809ce.bindPopup(popup_bac4b905f2c0a9bcd92ff55e816cbce3)
+        ;
+
+        
+    
+    
+            marker_b6cfec0b693bcffa6195c921f30809ce.bindTooltip(
+                `<div>
+                     ID: 26
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b6cfec0b693bcffa6195c921f30809ce.setIcon(icon_7ae526c00aa9260df84d076da11b85cb);
+            
+    
+            var marker_c14652c48ac63656a673e6c92cb0dbe6 = L.marker(
+                [40.8751897, 29.2543039],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_9f57762ee5b709f005806731c7dc9166 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3d22a7cb1e58ad386c54ff41d0d89fcb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14a78d4453fb6db63131c54a2c033671 = $(`<div id="html_14a78d4453fb6db63131c54a2c033671" style="width: 100.0%; height: 100.0%;">İstasyon ID: 27</div>`)[0];
+                popup_3d22a7cb1e58ad386c54ff41d0d89fcb.setContent(html_14a78d4453fb6db63131c54a2c033671);
+            
+        
+
+        marker_c14652c48ac63656a673e6c92cb0dbe6.bindPopup(popup_3d22a7cb1e58ad386c54ff41d0d89fcb)
+        ;
+
+        
+    
+    
+            marker_c14652c48ac63656a673e6c92cb0dbe6.bindTooltip(
+                `<div>
+                     ID: 27
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c14652c48ac63656a673e6c92cb0dbe6.setIcon(icon_9f57762ee5b709f005806731c7dc9166);
+            
+    
+            var marker_8046d0a4694fd85dd6f365376970bb3e = L.marker(
+                [40.8792929, 29.2204988],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_b5185e45456f9b3d526a41680e4797c1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_053c8dbdf8b3129c940dbabccb6a4fde = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec152d7520ff2024b7c2904a586273cf = $(`<div id="html_ec152d7520ff2024b7c2904a586273cf" style="width: 100.0%; height: 100.0%;">İstasyon ID: 28</div>`)[0];
+                popup_053c8dbdf8b3129c940dbabccb6a4fde.setContent(html_ec152d7520ff2024b7c2904a586273cf);
+            
+        
+
+        marker_8046d0a4694fd85dd6f365376970bb3e.bindPopup(popup_053c8dbdf8b3129c940dbabccb6a4fde)
+        ;
+
+        
+    
+    
+            marker_8046d0a4694fd85dd6f365376970bb3e.bindTooltip(
+                `<div>
+                     ID: 28
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8046d0a4694fd85dd6f365376970bb3e.setIcon(icon_b5185e45456f9b3d526a41680e4797c1);
+            
+    
+            var marker_3e4fa49d850bb98b56144854669e68d1 = L.marker(
+                [40.8843453, 29.2359312],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_8ea2168c6d3f54687933c830c2e01412 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f9f54870b5acbc921f75c97bfedd9ca2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_efb6133c933c57a266156371900d458d = $(`<div id="html_efb6133c933c57a266156371900d458d" style="width: 100.0%; height: 100.0%;">İstasyon ID: 29</div>`)[0];
+                popup_f9f54870b5acbc921f75c97bfedd9ca2.setContent(html_efb6133c933c57a266156371900d458d);
+            
+        
+
+        marker_3e4fa49d850bb98b56144854669e68d1.bindPopup(popup_f9f54870b5acbc921f75c97bfedd9ca2)
+        ;
+
+        
+    
+    
+            marker_3e4fa49d850bb98b56144854669e68d1.bindTooltip(
+                `<div>
+                     ID: 29
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3e4fa49d850bb98b56144854669e68d1.setIcon(icon_8ea2168c6d3f54687933c830c2e01412);
+            
+    
+            var marker_f2118632bde96547493ac51d52bbdef2 = L.marker(
+                [40.8908871, 29.2632647],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_8b6143dd740061097fde94d009876219 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d90201fbecc9e10cefaf144bb7198044 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_81ce2ebb312c6ddef26d3cb4fa48d016 = $(`<div id="html_81ce2ebb312c6ddef26d3cb4fa48d016" style="width: 100.0%; height: 100.0%;">İstasyon ID: 30</div>`)[0];
+                popup_d90201fbecc9e10cefaf144bb7198044.setContent(html_81ce2ebb312c6ddef26d3cb4fa48d016);
+            
+        
+
+        marker_f2118632bde96547493ac51d52bbdef2.bindPopup(popup_d90201fbecc9e10cefaf144bb7198044)
+        ;
+
+        
+    
+    
+            marker_f2118632bde96547493ac51d52bbdef2.bindTooltip(
+                `<div>
+                     ID: 30
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f2118632bde96547493ac51d52bbdef2.setIcon(icon_8b6143dd740061097fde94d009876219);
+            
+    
+            var marker_9778aecd2b9c5339671ee1af23c27415 = L.marker(
+                [40.890674, 29.2342555],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_163d99a09d40a02752b5ad8eada21539 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9a31b073716aa642a74b83ad77d9117b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae0bb83072145d6de7b75d27845fd957 = $(`<div id="html_ae0bb83072145d6de7b75d27845fd957" style="width: 100.0%; height: 100.0%;">İstasyon ID: 31</div>`)[0];
+                popup_9a31b073716aa642a74b83ad77d9117b.setContent(html_ae0bb83072145d6de7b75d27845fd957);
+            
+        
+
+        marker_9778aecd2b9c5339671ee1af23c27415.bindPopup(popup_9a31b073716aa642a74b83ad77d9117b)
+        ;
+
+        
+    
+    
+            marker_9778aecd2b9c5339671ee1af23c27415.bindTooltip(
+                `<div>
+                     ID: 31
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9778aecd2b9c5339671ee1af23c27415.setIcon(icon_163d99a09d40a02752b5ad8eada21539);
+            
+    
+            var marker_435e281321c22217f430da4b62c75b7e = L.marker(
+                [40.886222, 29.236328],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_cbf8b6c07663dd36c4b126bb191367e4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5f555ee98bc390002e0eb358c7d4d654 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2b6233d009c77d1a62f59bc2c5b2a93 = $(`<div id="html_f2b6233d009c77d1a62f59bc2c5b2a93" style="width: 100.0%; height: 100.0%;">İstasyon ID: 32</div>`)[0];
+                popup_5f555ee98bc390002e0eb358c7d4d654.setContent(html_f2b6233d009c77d1a62f59bc2c5b2a93);
+            
+        
+
+        marker_435e281321c22217f430da4b62c75b7e.bindPopup(popup_5f555ee98bc390002e0eb358c7d4d654)
+        ;
+
+        
+    
+    
+            marker_435e281321c22217f430da4b62c75b7e.bindTooltip(
+                `<div>
+                     ID: 32
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_435e281321c22217f430da4b62c75b7e.setIcon(icon_cbf8b6c07663dd36c4b126bb191367e4);
+            
+    
+            var marker_2bd4a7c18c426085de5b011b8d7b6fd5 = L.marker(
+                [40.9393933, 29.3172635],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_9de237e3bedffb345af33cc63df31930 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bf3e7afe4cf8e0e30d5246345605fd18 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_27aa3e67c7b1976f3a938cce13fb92f3 = $(`<div id="html_27aa3e67c7b1976f3a938cce13fb92f3" style="width: 100.0%; height: 100.0%;">İstasyon ID: 33</div>`)[0];
+                popup_bf3e7afe4cf8e0e30d5246345605fd18.setContent(html_27aa3e67c7b1976f3a938cce13fb92f3);
+            
+        
+
+        marker_2bd4a7c18c426085de5b011b8d7b6fd5.bindPopup(popup_bf3e7afe4cf8e0e30d5246345605fd18)
+        ;
+
+        
+    
+    
+            marker_2bd4a7c18c426085de5b011b8d7b6fd5.bindTooltip(
+                `<div>
+                     ID: 33
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2bd4a7c18c426085de5b011b8d7b6fd5.setIcon(icon_9de237e3bedffb345af33cc63df31930);
+            
+    
+            var marker_d1bc7d3c2e5b9a3f06b2cbe72cb1dfc6 = L.marker(
+                [40.8806693, 29.255162],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_fda3bb56f26a5a0f367aff25ab7bce02 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1dc0e978e868f0e977aea9f93fcf90e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3694cc5091535b125872565f330883c2 = $(`<div id="html_3694cc5091535b125872565f330883c2" style="width: 100.0%; height: 100.0%;">İstasyon ID: 34</div>`)[0];
+                popup_1dc0e978e868f0e977aea9f93fcf90e1.setContent(html_3694cc5091535b125872565f330883c2);
+            
+        
+
+        marker_d1bc7d3c2e5b9a3f06b2cbe72cb1dfc6.bindPopup(popup_1dc0e978e868f0e977aea9f93fcf90e1)
+        ;
+
+        
+    
+    
+            marker_d1bc7d3c2e5b9a3f06b2cbe72cb1dfc6.bindTooltip(
+                `<div>
+                     ID: 34
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d1bc7d3c2e5b9a3f06b2cbe72cb1dfc6.setIcon(icon_fda3bb56f26a5a0f367aff25ab7bce02);
+            
+    
+            var marker_308615a95c30d09d052068ed1e342d48 = L.marker(
+                [40.8731683, 29.2652568],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_b4f1e4a40f3821957ea7f3373402a815 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3b86b64d71cf61d0b5119a94ffe70be0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d2b119eb97238f5b37af66e71f8f91e9 = $(`<div id="html_d2b119eb97238f5b37af66e71f8f91e9" style="width: 100.0%; height: 100.0%;">İstasyon ID: 35</div>`)[0];
+                popup_3b86b64d71cf61d0b5119a94ffe70be0.setContent(html_d2b119eb97238f5b37af66e71f8f91e9);
+            
+        
+
+        marker_308615a95c30d09d052068ed1e342d48.bindPopup(popup_3b86b64d71cf61d0b5119a94ffe70be0)
+        ;
+
+        
+    
+    
+            marker_308615a95c30d09d052068ed1e342d48.bindTooltip(
+                `<div>
+                     ID: 35
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_308615a95c30d09d052068ed1e342d48.setIcon(icon_b4f1e4a40f3821957ea7f3373402a815);
+            
+    
+            var marker_b246213a2ef1f11129035c93698a66df = L.marker(
+                [40.8736907, 29.26607],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_12e2d10aa21b43f2eeff21cab8dde7a6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_89daf61445c17989a38ab8a16130d816 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_33e85fef71bb936e466d3d7a0a2dc1bd = $(`<div id="html_33e85fef71bb936e466d3d7a0a2dc1bd" style="width: 100.0%; height: 100.0%;">İstasyon ID: 36</div>`)[0];
+                popup_89daf61445c17989a38ab8a16130d816.setContent(html_33e85fef71bb936e466d3d7a0a2dc1bd);
+            
+        
+
+        marker_b246213a2ef1f11129035c93698a66df.bindPopup(popup_89daf61445c17989a38ab8a16130d816)
+        ;
+
+        
+    
+    
+            marker_b246213a2ef1f11129035c93698a66df.bindTooltip(
+                `<div>
+                     ID: 36
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b246213a2ef1f11129035c93698a66df.setIcon(icon_12e2d10aa21b43f2eeff21cab8dde7a6);
+            
+    
+            var marker_08745e79ec110f5d3774c6a0d5c78b3c = L.marker(
+                [40.8760027, 29.2630048],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_8943734c77fbc11c89e32e53c46ccf28 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b8fa9812ba8f4536f1e5ca4ce37c20f7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a324c587776e663099bdd1c674a61e4 = $(`<div id="html_9a324c587776e663099bdd1c674a61e4" style="width: 100.0%; height: 100.0%;">İstasyon ID: 37</div>`)[0];
+                popup_b8fa9812ba8f4536f1e5ca4ce37c20f7.setContent(html_9a324c587776e663099bdd1c674a61e4);
+            
+        
+
+        marker_08745e79ec110f5d3774c6a0d5c78b3c.bindPopup(popup_b8fa9812ba8f4536f1e5ca4ce37c20f7)
+        ;
+
+        
+    
+    
+            marker_08745e79ec110f5d3774c6a0d5c78b3c.bindTooltip(
+                `<div>
+                     ID: 37
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_08745e79ec110f5d3774c6a0d5c78b3c.setIcon(icon_8943734c77fbc11c89e32e53c46ccf28);
+            
+    
+            var marker_e3a5853460bf391ca4d65387850b73a4 = L.marker(
+                [40.8800399, 29.2594429],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_714f8b46bd8e085fb44ecedae31c2488 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_605f2536fde53966149ca39a3a2d6653 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc44a68797f7b15f43600e1625b813c3 = $(`<div id="html_fc44a68797f7b15f43600e1625b813c3" style="width: 100.0%; height: 100.0%;">İstasyon ID: 38</div>`)[0];
+                popup_605f2536fde53966149ca39a3a2d6653.setContent(html_fc44a68797f7b15f43600e1625b813c3);
+            
+        
+
+        marker_e3a5853460bf391ca4d65387850b73a4.bindPopup(popup_605f2536fde53966149ca39a3a2d6653)
+        ;
+
+        
+    
+    
+            marker_e3a5853460bf391ca4d65387850b73a4.bindTooltip(
+                `<div>
+                     ID: 38
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e3a5853460bf391ca4d65387850b73a4.setIcon(icon_714f8b46bd8e085fb44ecedae31c2488);
+            
+    
+            var marker_877af95a6e23150d088a2db0b7e631a6 = L.marker(
+                [40.9350119, 29.3288072],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_1cf2e68ac90437f106517378ababbbcc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_22e3a29063a8ba1155e65ac1bcf3b33c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e28be5f3c21d9b98533d2726ed922f52 = $(`<div id="html_e28be5f3c21d9b98533d2726ed922f52" style="width: 100.0%; height: 100.0%;">İstasyon ID: 39</div>`)[0];
+                popup_22e3a29063a8ba1155e65ac1bcf3b33c.setContent(html_e28be5f3c21d9b98533d2726ed922f52);
+            
+        
+
+        marker_877af95a6e23150d088a2db0b7e631a6.bindPopup(popup_22e3a29063a8ba1155e65ac1bcf3b33c)
+        ;
+
+        
+    
+    
+            marker_877af95a6e23150d088a2db0b7e631a6.bindTooltip(
+                `<div>
+                     ID: 39
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_877af95a6e23150d088a2db0b7e631a6.setIcon(icon_1cf2e68ac90437f106517378ababbbcc);
+            
+    
+            var marker_104a85b27924bf2646d49f4658ef0b76 = L.marker(
+                [40.9194604, 29.2866564],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_05e84bfa35e6ea795f1834be6829441e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_29fab14ac32e24574eeee054dd66a40b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed6687dbb7973cb5ce07100aa9094c8c = $(`<div id="html_ed6687dbb7973cb5ce07100aa9094c8c" style="width: 100.0%; height: 100.0%;">İstasyon ID: 40</div>`)[0];
+                popup_29fab14ac32e24574eeee054dd66a40b.setContent(html_ed6687dbb7973cb5ce07100aa9094c8c);
+            
+        
+
+        marker_104a85b27924bf2646d49f4658ef0b76.bindPopup(popup_29fab14ac32e24574eeee054dd66a40b)
+        ;
+
+        
+    
+    
+            marker_104a85b27924bf2646d49f4658ef0b76.bindTooltip(
+                `<div>
+                     ID: 40
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_104a85b27924bf2646d49f4658ef0b76.setIcon(icon_05e84bfa35e6ea795f1834be6829441e);
+            
+    
+            var marker_900148bdb8ab57fa4697263f8e5a4642 = L.marker(
+                [40.8942418, 29.2593302],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_49585fcd3518808226cd1b40bf921448 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6fca243204744ce973fbb61c6ba80745 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b4d7c262bdee81568a34b675946af05 = $(`<div id="html_4b4d7c262bdee81568a34b675946af05" style="width: 100.0%; height: 100.0%;">İstasyon ID: 41</div>`)[0];
+                popup_6fca243204744ce973fbb61c6ba80745.setContent(html_4b4d7c262bdee81568a34b675946af05);
+            
+        
+
+        marker_900148bdb8ab57fa4697263f8e5a4642.bindPopup(popup_6fca243204744ce973fbb61c6ba80745)
+        ;
+
+        
+    
+    
+            marker_900148bdb8ab57fa4697263f8e5a4642.bindTooltip(
+                `<div>
+                     ID: 41
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_900148bdb8ab57fa4697263f8e5a4642.setIcon(icon_49585fcd3518808226cd1b40bf921448);
+            
+    
+            var marker_4e90b18ee52c08505d014149c4c64372 = L.marker(
+                [40.8807816, 29.2499652],
+                {
+}
+            ).addTo(map_749567afdfebde85548b1ffe4c91e4d2);
+        
+    
+            var icon_cbf6169642c7f69c7c9a4b0c5e09d32e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_77f79b2c111b3331fe6c45c62ee44401 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6ce32491b58ae96ce219ef4343fa91f = $(`<div id="html_f6ce32491b58ae96ce219ef4343fa91f" style="width: 100.0%; height: 100.0%;">İstasyon ID: 42</div>`)[0];
+                popup_77f79b2c111b3331fe6c45c62ee44401.setContent(html_f6ce32491b58ae96ce219ef4343fa91f);
+            
+        
+
+        marker_4e90b18ee52c08505d014149c4c64372.bindPopup(popup_77f79b2c111b3331fe6c45c62ee44401)
+        ;
+
+        
+    
+    
+            marker_4e90b18ee52c08505d014149c4c64372.bindTooltip(
+                `<div>
+                     ID: 42
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4e90b18ee52c08505d014149c4c64372.setIcon(icon_cbf6169642c7f69c7c9a4b0c5e09d32e);
+            
+</script>
+</html>
